@@ -165,6 +165,5 @@ dotnet add package Npgsql
 
 <div align="center">
 
-**⭐ Если проект оказался полезен — поставьте звёздочку!**
 
 </div>
